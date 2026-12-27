@@ -58,10 +58,12 @@ echo "deb [signed-by=/etc/apt/keyrings/mozilla.gpg] https://packages.mozilla.org
 # extrepo enable librewolf && extrepo update librewolf
 
 apt update
-apt install -t voltage calamares calamares-settings-kos xournalpp -y
+apt install -t voltage calamares calamares-settings-kos xournalpp mate-calc -y
 apt-mark hold calamares calamares-settings-kos
 
-apt install kazamos-desktop-base donatepage kos-welcome rustdesk supertuxkart-mini termom fcitx5 fcitx-qalam fcitx-kos-theme fcitx5-frontend-all appgallery -y
+apt install -y kazamos-desktop-base donatepage kos-welcome rustdesk supertuxkart-mini \
+   termom fcitx5 fcitx-qalam fcitx-kos-theme fcitx5-frontend-all kos-emojis reliabilitty
+
 #apt install -t mozilla firefox -y
 
 cp /etc/skel/.face /home/user/

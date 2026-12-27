@@ -33,6 +33,7 @@
     </property>
     <property name="custom" type="empty">
       <property name="Super_L" type="string" value="xfce4-popup-whiskermenu"/>
+      <property name="&lt;Shift&gt;F1" type="string" value="kos-emojis"/>
     </property>
   </property>
   <property name="xfwm4" type="empty">

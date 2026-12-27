@@ -1,6 +1,5 @@
 # XFCE
 xfwm4
-xfce4-terminal
 xfce4-screenshooter
 xfce4-clipman
 xfce4-screensaver
@@ -66,7 +65,6 @@ amd64-microcode
 # Fonts
 fonts-noto-core
 fonts-noto-color-emoji
-fonts-firacode
 fonts-sil-awami-nastaliq
 fonts-liberation
 fonts-nafees
@@ -92,7 +90,7 @@ gawk
 bc
 ffmpeg
 gparted
-mate-calc
+#mate-calc
 engrampa
 sudo
 btop
