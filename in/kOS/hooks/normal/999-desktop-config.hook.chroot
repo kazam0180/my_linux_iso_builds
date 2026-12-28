@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-wget -q https://raw.githubusercontent.com/Keyitdev/sddm-astronaut-theme/refs/heads/master/Backgrounds/purple_leaves.png -O /usr/share/backgrounds/purple_leaves.png
+wget https://raw.githubusercontent.com/Keyitdev/sddm-astronaut-theme/refs/heads/master/Backgrounds/purple_leaves.png -O /usr/share/backgrounds/purple_leaves.png
 
 # Hack - Since I can't get the wallpaper to apply
 echo "Wallpaper hack"
