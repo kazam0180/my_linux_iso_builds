@@ -61,8 +61,8 @@ apt update
 apt install -t voltage calamares calamares-settings-kos xournalpp mate-calc -y
 apt-mark hold calamares calamares-settings-kos
 
-apt install -y kazamos-desktop-base donatepage kos-welcome rustdesk supertuxkart-mini \
-   termom fcitx5 fcitx-qalam fcitx-kos-theme fcitx5-frontend-all kos-emojis reliabilitty
+apt install -y kos-persistence-setup kazamos-desktop-base kos-welcome rustdesk supertuxkart-mini \
+   termom fcitx5 fcitx-qalam fcitx-kos-theme fcitx5-frontend-all kos-emojis reliabilitty donatepage
 
 #apt install -t mozilla firefox -y
 
